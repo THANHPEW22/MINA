@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MINA STORE — 한국어 패션 셀렉트숍</title>
+  <meta name="description" content="MINA STORE — 실사 상품 사진과 가격을 확인하고 사이즈·색상·재고를 문의하세요.">
+  <link rel="canonical" href="https://minastore.shop/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="MINA STORE — 패션 셀렉트숍">
+  <meta property="og:description" content="아우터, 니트, 트레이닝 세트와 슈즈의 사진과 가격을 확인하세요.">
+  <meta property="og:url" content="https://minastore.shop/">
+  <meta property="og:image" content="https://minastore.shop/images/season.jpg">
+  <link rel="icon" href="images/mina-store-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="catalog.js?v=11" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#products">상품 목록으로 이동</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="MINA STORE 홈">
+      <span class="brand-image"><img src="images/mina-store-logo.png" alt="" width="96" height="96"></span>
+      <span>MINA STORE</span>
+    </a>
+    <nav aria-label="주 메뉴"><a href="#products" data-go="all">전체 상품</a><a href="#products" data-go="outer">아우터</a><a href="#products" data-go="tops">상의</a><a href="#products" data-go="sets">셋업</a><a href="#products" data-go="shoes">슈즈</a></nav>
+    <div class="actions"><button id="find" aria-label="상품 검색"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button><a href="#contact">상품 문의</a></div>
+  </header>
+  <main>
+    <h1 class="visually">미나스토어 패션 셀렉트숍</h1>
+    <section class="hero" aria-label="시즌 컬렉션">
+      <div class="track">
+        <div class="slide outer" ><div><small>WINTER OUTER</small><h2>포근하게 감싸는<br>겨울 아우터</h2><a href="#products" data-go="outer">아우터 보기</a></div></div>
+        <div class="slide sets" inert><div><small>SPORT EDIT</small><h2>가볍게 움직이는<br>하루의 시작</h2><a href="#products" data-go="sets">셋업 보기</a></div></div>
+        <div class="slide tops" inert><div><small>KNIT EDIT</small><h2>부드러운 결이<br>살아 있는 니트</h2><a href="#products" data-go="tops">상의 보기</a></div></div>
+      </div>
+      <div class="controls"><button aria-label="이전 배너">‹</button><button aria-label="다음 배너">›</button><button aria-label="자동 재생 정지">Ⅱ</button></div>
+    </section>
+    <section class="category-edit" aria-label="상품 카테고리"><div class="category-links"><a href="#products" data-go="outer"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 7 5 4 8 2 19l4 1 2-9-1 10h10l-1-10 2 9 4-1-2-11-3-3-2-1 M9 4l3 4 3-4 M12 8v13 M8.5 15l2-1 M15.5 15l-2-1"/></svg><span>아우터</span></a><a href="#products" data-go="tops"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 3 7 1.5 11l4 2L7 10v11h10V10l1.5 3 4-2L21 7l-5-3 M8 4q4 6 8 0 M8 4h8"/></svg><span>상의</span></a><a href="#products" data-go="sets"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5l3-2 2 2 2-2 3 2 2 8-3 1-1-6v7H5V8l-1 6-3-1z M8 5v10 M15 11h6l1 10h-3l-1-6-1 6h-3z"/></svg><span>셋업</span></a><a href="#products" data-go="shoes"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16l2-8 4 3 3-2 3 4 6 2q2 0 2 3v1H2z M2 16q8 2 20 1 M11 11l-2 2 M13 13l-2 2"/></svg><span>슈즈</span></a></div></section>
+    <section id="products" class="products" aria-labelledby="catalog-title">
+      <div class="heading"><h2 id="catalog-title">전체 상품</h2><span id="result-count" role="status"></span>
+      <select aria-label="상품 정렬"><option value="0">추천순</option><option value="1">낮은 가격순</option><option value="-1">높은 가격순</option></select></div>
+      <div class="catalog-tools" hidden>
+        <div class="filters" role="group" aria-label="상품 카테고리">
+          <button type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" data-filter="outer" aria-pressed="false">아우터</button>
+          <button type="button" data-filter="tops" aria-pressed="false">상의</button>
+          <button type="button" data-filter="sets" aria-pressed="false">셋업</button>
+          <button type="button" data-filter="shoes" aria-pressed="false">슈즈</button>
+        </div>
+        <label class="search"><span class="visually">상품 검색</span><input type="search" placeholder="상품명 또는 브랜드 검색"></label>
+      </div>
+      <p id="empty" hidden>일치하는 상품이 없습니다. <button>전체 상품 보기</button></p>
+      <div class="product-grid">
+      <article class="product"><a class="photo-trigger" href="/products/sp006"><img src="images/sp006.jpg" alt="Moncler 스타일 퍼 후드 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp006">Moncler 스타일 퍼 후드 패딩</a></h3><p>퍼 후드 · 블랙 패딩</p><strong>220,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp007"><img src="images/sp007.jpg" alt="Moncler 스타일 다운 베스트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp007">Moncler 스타일 다운 베스트</a></h3><p>블랙 다운 베스트</p><strong>250,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp008"><img src="images/sp008.jpg" alt="Moncler 스타일 글로시 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp008">Moncler 스타일 글로시 다운 패딩</a></h3><p>블랙 글로시 패딩</p><strong>220,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp009"><img src="images/sp009.jpg" alt="Moncler 스타일 네이비 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp009">Moncler 스타일 네이비 다운 패딩</a></h3><p>네이비 후드 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp010"><img src="images/sp010.jpg" alt="Moncler 스타일 블랙 후드 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp010">Moncler 스타일 블랙 후드 패딩</a></h3><p>블랙 후드 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp011"><img src="images/sp011.jpg" alt="Moncler 스타일 다운 재킷 컬렉션" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp011">Moncler 스타일 다운 재킷 컬렉션</a></h3><p>블랙·카키 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp012"><img src="images/sp012.jpg" alt="Moncler 스타일 퀼팅 집업 재킷" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp012">Moncler 스타일 퀼팅 집업 재킷</a></h3><p>블랙 퀼팅 집업</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp013"><img src="images/sp013.jpg" alt="Moncler 스타일 투톤 후드 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp013">Moncler 스타일 투톤 후드 패딩</a></h3><p>블랙·라이트 그레이 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp014"><img src="images/sp014.jpg" alt="Moncler 스타일 퍼 후드 다운 재킷" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp014">Moncler 스타일 퍼 후드 다운 재킷</a></h3><p>퍼 후드 · 블랙 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp015"><img src="images/sp015.jpg" alt="Moncler 스타일 화이트 후드 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp015">Moncler 스타일 화이트 후드 패딩</a></h3><p>화이트 후드 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp016"><img src="images/sp016.jpg" alt="Moncler 스타일 라이트 블루 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp016">Moncler 스타일 라이트 블루 다운 패딩</a></h3><p>라이트 블루 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp017"><img src="images/sp017.jpg" alt="Moncler 스타일 블랙 글로시 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp017">Moncler 스타일 블랙 글로시 패딩</a></h3><p>블랙 글로시 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp018"><img src="images/sp018.jpg" alt="Moncler 스타일 3컬러 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp018">Moncler 스타일 3컬러 다운 패딩</a></h3><p>네이비·화이트·핑크 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp019"><img src="images/sp019.jpg" alt="Moncler 스타일 투컬러 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp019">Moncler 스타일 투컬러 다운 패딩</a></h3><p>블랙·아이보리 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp020"><img src="images/sp020.jpg" alt="Thom Browne 스타일 블루 집업" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp020">Thom Browne 스타일 블루 집업</a></h3><p>라이트 블루 집업</p><strong>90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp021"><img src="images/sp021.jpg" alt="Thom Browne 스타일 베이지 후드 집업" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp021">Thom Browne 스타일 베이지 후드 집업</a></h3><p>베이지 후드 집업</p><strong>90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp022"><img src="images/sp022.jpg" alt="Thom Browne 스타일 네이비 가디건" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp022">Thom Browne 스타일 네이비 가디건</a></h3><p>네이비 니트 가디건</p><strong>90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp023"><img src="images/sp023.jpg" alt="Thom Browne 스타일 블루 가디건" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp023">Thom Browne 스타일 블루 가디건</a></h3><p>라이트 블루 니트 가디건</p><strong>90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp024"><img src="images/sp024.jpg" alt="Moncler 스타일 글로시 후드 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp024">Moncler 스타일 글로시 후드 패딩</a></h3><p>광택 있는 후드 패딩</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp025"><img src="images/sp025.jpg" alt="Thom Browne 스타일 화이트 셔츠" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp025">Thom Browne 스타일 화이트 셔츠</a></h3><p>화이트 셔츠 · 스트라이프 디테일</p><strong>90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/sp026"><img src="images/sp026.jpg" alt="Hermès 스타일 샌들 컬렉션" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/sp026">Hermès 스타일 샌들 컬렉션</a></h3><p>다양한 컬러의 샌들</p><strong>100,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-hat-scarf"><img src="images/polo-hat-scarf.jpg" alt="POLO RALPH LAUREN 비니·머플러 세트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-hat-scarf">POLO RALPH LAUREN 비니·머플러 세트</a></h3><p>니트 비니와 머플러 세트 · 다양한 컬러</p><strong>55,000원</strong></div></article>
+
+      <article class="product"><a class="photo-trigger" href="/products/stussy-down-140"><img src="images/stussy-down-140.jpg" alt="Stussy 스타일 다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/stussy-down-140">Stussy 스타일 다운 패딩</a></h3><p>블랙 다운 패딩 · 후드 디자인</p><strong>140,000원</strong></div></article>
+
+      <article class="product"><a class="photo-trigger" href="/products/stone-island-tee"><img src="images/stone-island-tee.jpg" alt="Stone Island 스타일 반팔 티셔츠" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/stone-island-tee">Stone Island 스타일 반팔 티셔츠</a></h3><p>반팔 티셔츠 · 다양한 컬러</p><strong>80,000원</strong></div></article>
+
+      <article class="product"><a class="photo-trigger" href="/products/moncler-pink-white"><img src="images/moncler-pink-white.jpg" alt="Moncler 스타일 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/moncler-pink-white">Moncler 스타일 핑크·화이트 패딩</a></h3><p>후드 구스다운 스타일</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/nike-tech"><img src="images/nike-tech.jpg" alt="Nike Tech 스타일 트레이닝 세트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/nike-tech">Nike Tech 스타일 트레이닝 세트</a></h3><p>후드 집업 + 조거 팬츠 · 다양한 컬러</p><strong>125,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-cable"><img src="images/polo-cable.jpg" alt="POLO RALPH LAUREN 케이블 니트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-cable">POLO RALPH LAUREN 케이블 니트</a></h3><p>클래식 케이블 짜임</p><strong>85,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/loro-loafer"><img src="images/loro-loafer.jpg" alt="Loro Piana 스타일 로퍼" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/loro-loafer">Loro Piana 스타일 베이지 로퍼</a></h3><p>스웨이드 스타일 · 데일리 슈즈</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/moncler-black"><img src="images/moncler-black.jpg" alt="Moncler 스타일 블랙 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/moncler-black">Moncler 스타일 블랙 구스다운</a></h3><p>블랙 패딩 점퍼 · 후드 디테일</p><strong>185,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/chrome-hearts"><img src="images/chrome-hearts.jpg" alt="Chrome Hearts 스타일 긴팔 티셔츠" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/chrome-hearts">Chrome Hearts 스타일 긴팔 티셔츠</a></h3><p>하트 패턴 스트라이프</p><strong>70,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt"><img src="images/polo-shirt.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 01" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 01</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-02"><img src="images/gallery/polo-shirt/05.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 02" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-02">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 02</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-03"><img src="images/gallery/polo-shirt/09.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 03" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-03">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 03</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-04"><img src="images/gallery/polo-shirt/13.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 04" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-04">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 04</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-05"><img src="images/gallery/polo-shirt/17.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 05" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-05">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 05</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-06"><img src="images/gallery/polo-shirt/21.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 06" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-06">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 06</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-07"><img src="images/gallery/polo-shirt/25.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 07" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-07">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 07</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-08"><img src="images/gallery/polo-shirt/29.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 08" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-08">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 08</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-09"><img src="images/gallery/polo-shirt/33.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 09" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-09">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 09</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product" data-category="tops"><a class="photo-trigger" href="/products/polo-shirt-10"><img src="images/gallery/polo-shirt/37.jpg" alt="POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 10" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-shirt-10">POLO RALPH LAUREN 폴로 셔츠 · 컬러 그룹 10</a></h3><p>반소매 폴로 셔츠 · 색상은 상품 사진 참고</p><strong>55,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/tracksuit-colors"><img src="images/tracksuit-colors.jpg" alt="스포츠 트레이닝 세트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/tracksuit-colors">스포츠 트레이닝 세트 컬렉션</a></h3><p>상·하의 세트 · 풀 컬러</p><strong>125,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/moncler-collection"><img src="images/moncler-collection.jpg" alt="Moncler 스타일 패딩 컬렉션" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/moncler-collection">Moncler 스타일 구스다운 컬렉션</a></h3><p>재킷 & 베스트 · 다양한 옵션</p><strong>180,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-hoodie"><img src="images/polo-hoodie.jpg" alt="POLO RALPH LAUREN 후드 집업" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-hoodie">POLO RALPH LAUREN 로고 후드</a></h3><p>후드 집업 · 로고 자수</p><strong>85,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-halfzip"><img src="images/polo-halfzip.jpg" alt="POLO RALPH LAUREN 하프집업 니트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-halfzip">POLO RALPH LAUREN 하프집업 니트</a></h3><p>자수 엠블럼 · 스탠드 카라</p><strong>85,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-ami"><img src="images/polo-ami.jpg" alt="POLO AMI 스타일 니트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-ami">POLO AMI 스타일 하트 니트</a></h3><p>하트 자수 · 배색 카라</p><strong>85,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/polo-knit"><img src="images/polo-knit.jpg" alt="POLO RALPH LAUREN 니트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/polo-knit">POLO RALPH LAUREN 니트 컬렉션</a></h3><p>카라 니트 · 그레이·화이트·네이비</p><strong>85,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/stone-island"><img src="images/stone-island.jpg" alt="Stone Island 스타일 니트" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/stone-island">Stone Island 스타일 니트웨어</a></h3><p>니트 & 후드 컬렉션</p><strong>80,000–90,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/canada-goose"><img src="images/canada-goose.jpg" alt="Canada Goose 스타일 파카" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/canada-goose">Canada Goose 스타일 구스다운 파카</a></h3><p>퍼 후드 · 겨울 아우터</p><strong>190,000원</strong></div></article>
+      <article class="product"><a class="photo-trigger" href="/products/stussy"><img src="images/stussy.jpg" alt="Stussy 스타일 구스다운 패딩" loading="lazy" decoding="async"></a><div><h3><a class="product-name" href="/products/stussy">Stussy 스타일 구스다운 패딩</a></h3><p>실사 구스다운 패딩 점퍼</p><strong>145,000원</strong></div></article>
+    </div></section>
+
+
+  </main>
+  <footer class="store-footer">
+    <div class="footer-columns">
+      <section class="store-intro">
+        <a class="footer-brand" href="/">MINA STORE</a>
+        <p>아우터 · 니트 · 셋업 · 슈즈</p>
+        <div class="social-actions" aria-describedby="social-status">
+          <a href="https://www.threads.com/@nguy.etanh44" target="_blank" rel="noopener noreferrer" aria-label="MINA STORE Threads">Threads</a><button disabled>Instagram</button>
+        </div>
+        <p id="social-status">Instagram 채널 준비 중</p>
+      </section>
+      <section class="shopping-guide" id="contact">
+        <a class="footer-kakao" href="http://qr.kakao.com/talk/E40GykPMudmlMfg.KH2yVKrSgYw-" target="_blank" rel="noopener noreferrer">카카오톡으로 문의하기 ↗</a>
+        <details class="policy-menu"><summary>주문 문의 및 구매 안내</summary><div class="policy-items">
+        <details><summary>주문 및 상품 문의</summary><p>상품 링크와 원하는 색상, 사이즈를 <a href="http://qr.kakao.com/talk/E40GykPMudmlMfg.KH2yVKrSgYw-" target="_blank" rel="noopener noreferrer">카카오톡 채팅</a>으로 보내 주세요.</p></details>
+        <details><summary>가격 및 재고</summary><p>표시 가격은 원화 기준입니다. 가격 범위가 표시된 상품은 선택한 디자인의 가격과 재고를 주문 전에 확인해 주세요.</p></details>
+        <details><summary>배송 안내</summary><p>주문 전 수령 지역에 따른 배송 가능 여부와 배송비, 예상 수령일을 확인해 주세요.</p></details>
+        <details><summary>교환 및 반품 안내</summary><p>구매 전 상품별 교환·반품 가능 조건과 신청 기간, 반송 비용을 확인해 주세요. 문의 시 상품명과 주문 정보를 함께 준비하면 상담에 도움이 됩니다.</p></details></div></details>
+      </section>
+    </div>
+    <div class="footer-bottom"><span>© 2026 MINA STORE</span><a href="/#products">전체 상품</a><a href="#top">맨 위로 ↑</a></div>
+  </footer>
+</body></html>
+
