@@ -1,4 +1,16 @@
 const categories = {
+  "sp038": "outer",
+  "sp037": "outer",
+  "sp036": "outer",
+  "sp035": "outer",
+  "sp034": "outer",
+  "sp033": "outer",
+  "sp032": "outer",
+  "sp031": "outer",
+  "sp030": "sets",
+  "sp029": "outer",
+  "sp028": "tops",
+  "sp027": "tops",
   "sp026": "shoes",
   "sp025": "tops",
   "sp024": "outer",
@@ -125,3 +137,4 @@ hero.addEventListener("touchend",e=>{
 });
 document.addEventListener("visibilitychange",schedule);
 schedule();
+

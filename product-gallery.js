@@ -4,10 +4,12 @@ const galleryControls = [...gallery.querySelectorAll(".gallery-prev, .gallery-ne
 const [galleryPrev, galleryNext, galleryCount, galleryThumbs] = galleryControls;
 const count = Number(gallery.dataset.photoCount);
 const firstExtra = Number(gallery.dataset.firstExtra || 2);
-const extraPhotos = Array.from({ length: count - 1 }, (_, index) => {
-  const number = String(index + firstExtra).padStart(2, "0");
-  return "/images/gallery/" + gallery.dataset.product + "/" + number + ".jpg";
-});
+const extraPhotos = gallery.dataset.extraPhotos
+  ? gallery.dataset.extraPhotos.split(",").filter(Boolean)
+  : Array.from({ length: count - 1 }, (_, index) => {
+      const number = String(index + firstExtra).padStart(2, "0");
+      return "/images/gallery/" + gallery.dataset.product + "/" + number + ".jpg";
+    });
 const activeGallery = {
   photos: [detailImage.src, ...extraPhotos],
   name: document.querySelector("#detail-title").textContent,
@@ -51,3 +53,4 @@ galleryNext.addEventListener("click", () => showGalleryPhoto(activeGallery.index
 
 for (const control of galleryControls) control.hidden = false;
 showGalleryPhoto(0);
+
